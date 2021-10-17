@@ -54,8 +54,8 @@ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191008
 - The University of Tokyo President's Award: The University of Tokyo Taido Club, 2013 https://www.u-tokyo.ac.jp/content/400010080.pdf
 
 ### Activities
-- Bouldering & climbing: 初段, V7 阪大山岳部 & 中之島山岳部 https://nakanoshima-sangaku.github.io/
-- Martial arts: Taido, 初段, black belt 東大躰道部 http://ut-taido.com/
+- Bouldering, climbing: 初段, V7 阪大山岳部 & 中之島山岳部 https://nakanoshima-sangaku.github.io/
+- Martial arts (Taido): 初段, black belt 東大躰道部 http://ut-taido.com/
 - Programming: ou-med python party 阪医python会 https://oumpy.github.io/
 - Startup: FoundX Fellows Program (2020) @Startup Inception Program of The University of Tokyo https://foundx.jp
 
