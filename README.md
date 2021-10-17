@@ -58,6 +58,6 @@ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191008
 - Startup: FoundX Fellows Program (2020) @Startup Inception Program of The University of Tokyo https://foundx.jp
 
 ### Certifications
-- December 2019: 日本医師会ACLS(二次救命処置)研修 修了 指定研修会 @第60回中河内コース
+- December 2019: 日本医師会ACLS(二次救命処置)研修 修了 @第60回中河内コース
 - August 2019: がん等の診療に携わる医師等に対する緩和ケア研修会 修了 @市立東大阪医療センター
 - March 2019: 大阪大学MD研究者育成プログラム 修了 @Kitazawa Lab https://kitazawa-lab.jp/member/old.html
