@@ -25,7 +25,7 @@ https://scholar.google.co.jp/citations?user=Zz1AoQ0AAAAJ
 - (Book) December 2019: 私にとっての“Choosing Wisely” 医学生・研修医・若手医師の“モヤモヤ”から
 
 - (Public health) 
-Yuki Miyazaki, Takahiro Tabuchi
+**Yuki Miyazaki**, Takahiro Tabuchi
 "Educational gradients in the use of electronic cigarettes including heat-not-burn tobacco products in Japan". Plos One 2018;13:e0191008.doi:10.1371/journal.pone.0191008
 http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191008
  
@@ -39,9 +39,9 @@ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191008
 
 - Poster 2018: 高齢期において進行性難治性心不全を呈しPKD1フレームシフト変異が同定された多発性嚢胞腎の1例, **宮崎友希**, 肥後修一朗, 諏訪恵信, 中本敬, 世良英子, 溝手勇, 水野裕八, 藤尾慈, 彦惣俊吾, 坂田泰史, 医学生研修医の日本内科学会ことはじめ2018京都  https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-16K09500/
 
-- Poster 2017: "Educational gradients in the use of electronic cigarettes including heat-not-burn tobacco products in Japan", Yuki Miyazaki, Takahiro Tabuchi, June 2017, Society for Epidemiologic Research 50th Anniversary Meeting, Seattle, United States https://epiresearch.org/annual-meeting/archives-2/50th-anniversary/
+- Poster 2017: "Educational gradients in the use of electronic cigarettes including heat-not-burn tobacco products in Japan", **Yuki Miyazaki**, Takahiro Tabuchi, June 2017, Society for Epidemiologic Research 50th Anniversary Meeting, Seattle, United States https://epiresearch.org/annual-meeting/archives-2/50th-anniversary/
 
-- 2014: 両親媒性分子とコロイド複合系における粒子分別現象, 宮崎 友希, 田中 肇, 日本物理学会講演概要集 69.1.2(0), 402, 2014 一般社団法人 日本物理学会  https://ci.nii.ac.jp/naid/110009835002
+- 2014: 両親媒性分子とコロイド複合系における粒子分別現象, **宮崎友希**, 田中 肇, 日本物理学会講演概要集 69.1.2(0), 402, 2014 一般社団法人 日本物理学会  https://ci.nii.ac.jp/naid/110009835002
 
 ### Awards
 
