@@ -1,15 +1,14 @@
-# Yuki Miyazaki, M.D.
+# Yuki Miyazaki, M.D., B.S. in Applied Physics
 
 ## What's new
-- Activity (Startup) 2020: FoundX Fellows Program @Startup Inception Program of The University of Tokyo https://foundx.jp
-- Publication (Book) December 2019: 私にとっての“Choosing Wisely” 医学生・研修医・若手医師の“モヤモヤ”から
-- Award (Onsight programming) August 2019: President's Award @Atmacup
-https://atma.connpass.com/event/138332/
+- 学会発表 July 2021: 第128回　近畿精神神経学会 https://psy089.wixsite.com/website
 
 ### Work experience
-- April 2019 - Present: Junior resident
+- April 2021 - Present: Senior resident
+- April 2020 - March 2021: Junior resident @Osaka University Hospital
+- April 2019 - March 2020: Junior resident @Higashiosaka City Medical Center https://www.higashiosaka-mc.jp/
 
-- October 2019 - Present: Specially Appointed Researcher @Osaka University 
+- October 2019 - March 2020: Specially Appointed Researcher @Osaka University 
 - 2015 - 2019: Research Assistant @Osaka University 
 - January 2018 - March 2018: Visiting Researcher @the University of Melbourne 
 - 2013: Teaching Assistant @the University of Tokyo
@@ -22,18 +21,33 @@ https://atma.connpass.com/event/138332/
  
 ### Publication
 https://scholar.google.co.jp/citations?user=Zz1AoQ0AAAAJ
+
+- (Book) December 2019: 私にとっての“Choosing Wisely” 医学生・研修医・若手医師の“モヤモヤ”から
+
 - (Public health) 
 Yuki Miyazaki, Takahiro Tabuchi
 "Educational gradients in the use of electronic cigarettes including heat-not-burn tobacco products in Japan". Plos One 2018;13:e0191008.doi:10.1371/journal.pone.0191008
 http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191008
 (This was also published in Japanese newspapers)
  
-### Poster presentations
-- ”A case of polycystic kidney with progressive refractory heart failure in old age and pkd 1 frame shift mutation was identified”, April 2018, Japanese Medical Society of Internal Medicine
+### Presentations
 
-- ”Educational gradients in the use of electronic cigarettes including heat-not-burn tobacco products in Japan”, June 2017, Society for Epidemiologic Research 50th Anniversary Meeting, Seattle, United States
+- 2021: Totally Locked-in Syndromeを呈した高齢ボツリヌス症の一例, 木原圭梧, 梶山裕太, <u> 宮崎友希 </u>, 厚井知実, 江左尚哉, 木村康義, 岡崎周平, 野邊亮丞, 大野喜代志, 嶋津岳士, 望月秀樹, 第118回 日本神経学会近畿地方会 2021年3月7日
+
+- 2020: NORSEを含む難治性てんかんを合併する脳炎の臨床的特徴と頻度, 西川 徹, 竹中 友洋, <u> 宮崎 友希 </u>, 浅井 可奈子, 白旗 恵美, 木村 康義, 宮下 典子, 隅 寿恵, 中 隆, 第61回日本神経学会学術大会 2020年5月 (一社)日本神経学会
+
+- 2020: 早期免疫療法と深麻酔により良好な経過を得たNew onset refractory status epilepticus (NORSE) の一例, 竹中 友洋, 西川 徹, <u> 宮崎 友希 </u>, 浅井 可奈子, 白旗 恵美, 木村 康義, 宮下 典子, 隅 寿恵, 中 隆, 第115回 日本神経学会近畿地方会 2019年12月7日
+
+- Poster 2018: 高齢期において進行性難治性心不全を呈しPKD1フレームシフト変異が同定された多発性嚢胞腎の1例, 医学生研修医の日本内科学会ことはじめ2018京都  https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-16K09500/
+
+- Poster 2017: ”Educational gradients in the use of electronic cigarettes including heat-not-burn tobacco products in Japan”, June 2017, Society for Epidemiologic Research 50th Anniversary Meeting, Seattle, United States
 
 ### Awards
+
+- President's Award:
+Atmacup, August 2019 (Onsight programming)
+https://atma.connpass.com/event/138332/
+
 - The Japan Research Institute Award:
 NASA Space Apps Challenge Osaka 2017 (Hackathon)
 https://spaceappschallenge.space/home/
@@ -47,6 +61,7 @@ The University of Tokyo Taido Club, 2013
 https://www.u-tokyo.ac.jp/content/400010080.pdf
 
 ### Activities
-- programming: (ou-med python party 阪医python会 http://pythonoum.wordpress.com/)
-- bouldering&climbing: 初段, V7 (阪大山岳部&中之島山岳部 http://nakanoshima-sangaku.jpn.org/)
+- programming: (ou-med python party 阪医python会 https://oumpy.github.io/)
+- bouldering & climbing: 初段, V7 (阪大山岳部 & 中之島山岳部 https://nakanoshima-sangaku.github.io/)
 - martial arts: Taido, 初段, black belt (東大躰道部 http://ut-taido.com/)
+- startup: FoundX Fellows Program (2020) @Startup Inception Program of The University of Tokyo https://foundx.jp
