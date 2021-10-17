@@ -1,7 +1,7 @@
 # Yuki Miyazaki, M.D., B.S. in Applied Physics
 
 ## What's new
-- 学会発表 July 2021: 第128回　近畿精神神経学会 https://psy089.wixsite.com/website
+- 学会発表 July 2021: 第128回 近畿精神神経学会 https://psy089.wixsite.com/website
 
 ### Work experience
 - April 2021 - Present: Senior resident
@@ -19,7 +19,7 @@
 - April 2011 - March 2013: Bachelor's degree, Department of Applied Physics, School of Engineering, the University of Tokyo, Tokyo, Japan
 - April 2009 - March 2011: College of Arts and Science, the University of Tokyo, Tokyo, Japan
  
-### Publication
+### Publications
 https://scholar.google.co.jp/citations?user=Zz1AoQ0AAAAJ
 
 - (Book) December 2019: 私にとっての“Choosing Wisely” 医学生・研修医・若手医師の“モヤモヤ”から
@@ -32,36 +32,28 @@ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191008
  
 ### Presentations
 
-- 2021: Totally Locked-in Syndromeを呈した高齢ボツリヌス症の一例, 木原圭梧, 梶山裕太, <u> 宮崎友希 </u>, 厚井知実, 江左尚哉, 木村康義, 岡崎周平, 野邊亮丞, 大野喜代志, 嶋津岳士, 望月秀樹, 第118回 日本神経学会近畿地方会 2021年3月7日
+- 2021: Totally Locked-in Syndromeを呈した高齢ボツリヌス症の一例, 木原圭梧, 梶山裕太, **宮崎友希**, 厚井知実, 江左尚哉, 木村康義, 岡崎周平, 野邊亮丞, 大野喜代志, 嶋津岳士, 望月秀樹, 第118回 日本神経学会近畿地方会 2021年3月7日
 
-- 2020: NORSEを含む難治性てんかんを合併する脳炎の臨床的特徴と頻度, 西川 徹, 竹中 友洋, <u> 宮崎 友希 </u>, 浅井 可奈子, 白旗 恵美, 木村 康義, 宮下 典子, 隅 寿恵, 中 隆, 第61回日本神経学会学術大会 2020年5月 (一社)日本神経学会
+- 2020: NORSEを含む難治性てんかんを合併する脳炎の臨床的特徴と頻度, 西川 徹, 竹中 友洋, **宮崎友希**, 浅井 可奈子, 白旗 恵美, 木村 康義, 宮下 典子, 隅 寿恵, 中 隆, 第61回日本神経学会学術大会 2020年5月 (一社)日本神経学会
 
-- 2020: 早期免疫療法と深麻酔により良好な経過を得たNew onset refractory status epilepticus (NORSE) の一例, 竹中 友洋, 西川 徹, <u> 宮崎 友希 </u>, 浅井 可奈子, 白旗 恵美, 木村 康義, 宮下 典子, 隅 寿恵, 中 隆, 第115回 日本神経学会近畿地方会 2019年12月7日
+- 2020: 早期免疫療法と深麻酔により良好な経過を得たNew onset refractory status epilepticus (NORSE) の一例, 竹中 友洋, 西川 徹, **宮崎友希**, 浅井 可奈子, 白旗 恵美, 木村 康義, 宮下 典子, 隅 寿恵, 中 隆, 第115回 日本神経学会近畿地方会 2019年12月7日
 
-- Poster 2018: 高齢期において進行性難治性心不全を呈しPKD1フレームシフト変異が同定された多発性嚢胞腎の1例, 医学生研修医の日本内科学会ことはじめ2018京都  https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-16K09500/
+- Poster 2018: 高齢期において進行性難治性心不全を呈しPKD1フレームシフト変異が同定された多発性嚢胞腎の1例, **宮崎友希**, 肥後修一朗, 諏訪恵信, 中本敬, 世良英子, 溝手勇, 水野裕八, 藤尾慈, 彦惣俊吾, 坂田泰史, 医学生研修医の日本内科学会ことはじめ2018京都  https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-16K09500/
 
 - Poster 2017: ”Educational gradients in the use of electronic cigarettes including heat-not-burn tobacco products in Japan”, June 2017, Society for Epidemiologic Research 50th Anniversary Meeting, Seattle, United States
 
 ### Awards
 
-- President's Award:
-Atmacup, August 2019 (Onsight programming)
-https://atma.connpass.com/event/138332/
+- President's Award: Atmacup, August 2019 (Onsight programming) https://atma.connpass.com/event/138332/
 
-- The Japan Research Institute Award:
-NASA Space Apps Challenge Osaka 2017 (Hackathon)
-https://spaceappschallenge.space/home/
+- The Japan Research Institute Award: NASA Space Apps Challenge Osaka 2017 (Hackathon) https://spaceappschallenge.space/home/
 
-- 3rd Annual MOLBOT Award:
-Team UT-Komaba, BIOMOD 2013 (Annual biomolecular design competition at Harvard University)
-http://biomod.net/winners/2013.html
+- 3rd Annual MOLBOT Award: Team UT-Komaba, BIOMOD 2013 (Annual biomolecular design competition at Harvard University) http://biomod.net/winners/2013.html
  
-- The University of Tokyo President's Award:
-The University of Tokyo Taido Club, 2013
-https://www.u-tokyo.ac.jp/content/400010080.pdf
+- The University of Tokyo President's Award: The University of Tokyo Taido Club, 2013 https://www.u-tokyo.ac.jp/content/400010080.pdf
 
 ### Activities
-- programming: (ou-med python party 阪医python会 https://oumpy.github.io/)
-- bouldering & climbing: 初段, V7 (阪大山岳部 & 中之島山岳部 https://nakanoshima-sangaku.github.io/)
-- martial arts: Taido, 初段, black belt (東大躰道部 http://ut-taido.com/)
+- programming: ou-med python party 阪医python会 https://oumpy.github.io/
+- bouldering & climbing: 初段, V7 阪大山岳部 & 中之島山岳部 https://nakanoshima-sangaku.github.io/
+- martial arts: Taido, 初段, black belt 東大躰道部 http://ut-taido.com/
 - startup: FoundX Fellows Program (2020) @Startup Inception Program of The University of Tokyo https://foundx.jp
