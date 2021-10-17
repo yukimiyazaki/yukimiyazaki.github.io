@@ -57,3 +57,8 @@ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191008
 - bouldering & climbing: 初段, V7 阪大山岳部 & 中之島山岳部 https://nakanoshima-sangaku.github.io/
 - martial arts: Taido, 初段, black belt 東大躰道部 http://ut-taido.com/
 - startup: FoundX Fellows Program (2020) @Startup Inception Program of The University of Tokyo https://foundx.jp
+
+### Certifications
+- 2019 December: 日本医師会ACLS(二次救命処置)研修 修了 指定研修会 @第60回中河内コース
+- 2019 August: がん等の診療に携わる医師等に対する緩和ケア研修会 修了 @市立東大阪医療センター
+- 2019 March: 大阪大学MD研究者育成プログラム 修了 @Kitazawa Lab https://kitazawa-lab.jp/member/old.html
