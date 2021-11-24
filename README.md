@@ -1,6 +1,7 @@
 # Yuki Miyazaki, M.D.
 
 ## What's new
+- November 2021: Submitted new paper!
 - 学会発表 July 2021: 第128回 近畿精神神経学会 https://psy089.wixsite.com/website
 
 ### Work experience
