@@ -3,10 +3,10 @@
 ## What's new
 - November 2021: Submitted new paper!
 - 学会発表 July 2021: 第128回 近畿精神神経学会 https://psy089.wixsite.com/website
+- MISC 2021: 三浦 耕人, 鐘本 英輝, 佐竹 祐人, **宮崎 友希**, 岩瀬 真生, 池田 学. バイオマーカー上アルツハイマー病が示唆された最遅発性統合失調症様精神病の一例 リスペリドンでの薬物加療が奏功したことに注目して. 老年精神医学雑誌. 2021. 32. 増刊I. 237-237
 - TV出演 Jan 2022: NHKBS1スペシャル『私たちのデジタル医療革命2022』 https://www.nhk.jp/p/bs1sp/ts/YMKV7LM62W/episode/te/JY3W6X786X/
 - TV出演 Feb 2022: テレビ東京 ガイアの夜明け『認知症と向き合う』 https://www.tv-tokyo.co.jp/gaia/backnumber4/preview_20220211.html
 - 学会発表 March 1st 2022: 第24回日本ヒト脳機能マッピング学会 シンポジウム７ウェアラブル脳波計の可能性と問題点『認知症診療におけるシート型脳波計の応用』畑 真弘, **宮崎 友希**, 柳澤 琢史, 垰本 大喜, 佐竹 祐人, 佐藤 俊介, 鐘本 英輝, 吉山 顕次, 石井 良平, 池田学
-- MISC 2021: 三浦 耕人, 鐘本 英輝, 佐竹 祐人, **宮崎 友希**, 岩瀬 真生, 池田 学. バイオマーカー上アルツハイマー病が示唆された最遅発性統合失調症様精神病の一例 リスペリドンでの薬物加療が奏功したことに注目して. 老年精神医学雑誌. 2021. 32. 増刊I. 237-237
 - 学会雑誌 March 2022: Submitted new draft!
 
 ### Work experience
@@ -20,6 +20,7 @@
 - 2013: Teaching Assistant @the University of Tokyo
 
 ### Education
+- April 2022 - Present: Ph.D student, Graduate School of Medicine, Osaka University, Osaka, Japan
 - September 2014 - March 2019: Medical School, Osaka University, Osaka, Japan
 - April 2013 - August 2014: Department of Applied Physics, Graduate School of Engineering, the University of Tokyo, Tokyo, Japan
 - April 2011 - March 2013: Bachelor's degree, Department of Applied Physics, School of Engineering, the University of Tokyo, Tokyo, Japan
@@ -37,13 +38,13 @@ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191008
  
 ### Presentations
 
-- 2021: Totally Locked-in Syndromeを呈した高齢ボツリヌス症の一例, 木原圭梧, 梶山裕太, **宮崎友希**, 厚井知実, 江左尚哉, 木村康義, 岡崎周平, 野邊亮丞, 大野喜代志, 嶋津岳士, 望月秀樹, 第118回 日本神経学会近畿地方会 2021年3月7日
+- 2021: Totally Locked-in Syndromeを呈した高齢ボツリヌス症の一例, 木原 圭梧, 梶山 裕太, **宮崎 友希**, 厚井 知実, 江左 尚哉, 木村 康義, 岡崎 周平, 野邊 亮丞, 大野 喜代志, 嶋津 岳士, 望月 秀樹, 第118回 日本神経学会近畿地方会 2021年3月7日
 
-- 2020: NORSEを含む難治性てんかんを合併する脳炎の臨床的特徴と頻度, 西川 徹, 竹中 友洋, **宮崎友希**, 浅井 可奈子, 白旗 恵美, 木村 康義, 宮下 典子, 隅 寿恵, 中 隆, 第61回日本神経学会学術大会 2020年5月 (一社)日本神経学会
+- 2020: NORSEを含む難治性てんかんを合併する脳炎の臨床的特徴と頻度, 西川 徹, 竹中 友洋, **宮崎 友希**, 浅井 可奈子, 白旗 恵美, 木村 康義, 宮下 典子, 隅 寿恵, 中 隆, 第61回日本神経学会学術大会 2020年5月 (一社)日本神経学会
 
-- 2019: 早期免疫療法と深麻酔により良好な経過を得たNew onset refractory status epilepticus (NORSE) の一例, 竹中 友洋, 西川 徹, **宮崎友希**, 浅井 可奈子, 白旗 恵美, 木村 康義, 宮下 典子, 隅 寿恵, 中 隆, 第115回 日本神経学会近畿地方会 2019年12月7日
+- 2019: 早期免疫療法と深麻酔により良好な経過を得たNew onset refractory status epilepticus (NORSE) の一例, 竹中 友洋, 西川 徹, **宮崎 友希**, 浅井 可奈子, 白旗 恵美, 木村 康義, 宮下 典子, 隅 寿恵, 中 隆, 第115回 日本神経学会近畿地方会 2019年12月7日
 
-- Poster 2018: 高齢期において進行性難治性心不全を呈しPKD1フレームシフト変異が同定された多発性嚢胞腎の1例, **宮崎友希**, 肥後修一朗, 諏訪恵信, 中本敬, 世良英子, 溝手勇, 水野裕八, 藤尾慈, 彦惣俊吾, 坂田泰史, 医学生研修医の日本内科学会ことはじめ2018京都  https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-16K09500/
+- Poster 2018: 高齢期において進行性難治性心不全を呈しPKD1フレームシフト変異が同定された多発性嚢胞腎の1例, **宮崎 友希**, 肥後 修一朗, 諏訪 恵信, 中本 敬, 世良 英子, 溝手 勇, 水野 裕八, 藤尾 慈, 彦惣 俊吾, 坂田 泰史, 医学生研修医の日本内科学会ことはじめ2018京都  https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-16K09500/
 
 - Poster 2017: "Educational gradients in the use of electronic cigarettes including heat-not-burn tobacco products in Japan", **Yuki Miyazaki**, Takahiro Tabuchi, June 2017, Society for Epidemiologic Research 50th Anniversary Meeting, Seattle, United States https://epiresearch.org/annual-meeting/archives-2/50th-anniversary/
 
@@ -62,7 +63,7 @@ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191008
 ### Activities
 - Bouldering, climbing: 初段, V7 阪大山岳部, 中之島山岳部 https://nakanoshima-sangaku.github.io/
 - Martial arts (Taido): 初段, black belt 東大躰道部 http://ut-taido.com/
-- Programming: ou-med python party 阪医python会 https://oumpy.github.io/
+- Programming: ou-med python party 阪医python会(情報医科学研究会) https://oumpy.github.io/
 - Startup: FoundX Fellows Program (2020) @Startup Inception Program of The University of Tokyo https://foundx.jp
 
 ### Certifications
