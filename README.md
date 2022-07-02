@@ -7,7 +7,7 @@
 - TV出演 Jan 2022: NHKBS1スペシャル『私たちのデジタル医療革命2022』 https://www.nhk.jp/p/bs1sp/ts/YMKV7LM62W/episode/te/JY3W6X786X/
 - TV出演 Feb 2022: テレビ東京 ガイアの夜明け『認知症と向き合う』 https://www.tv-tokyo.co.jp/gaia/backnumber4/preview_20220211.html
 - 学会発表 March 1st 2022:『認知症診療におけるシート型脳波計の応用』畑 真弘, **宮崎 友希**, 柳澤 琢史, 垰本 大喜, 佐竹 祐人, 佐藤 俊介, 鐘本 英輝, 吉山 顕次, 石井 良平, 池田 学, 第24回日本ヒト脳機能マッピング学会 シンポジウム７ ウェアラブル脳波計の可能性と問題点
-- 学会雑誌 March 2022: Submitted new draft!
+- 学会雑誌 June 2022: 『認知症診療における脳波検査の新たな役割への期待』畑 真弘, **宮崎 友希**, 池田 学, 精神医学, 第64巻 第6号, pp.885-891.
 
 ### Work experience
 - April 2021 - Present: Senior resident
@@ -64,3 +64,9 @@ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191008
 - December 2019: 日本医師会ACLS(二次救命処置)研修 修了 @第60回中河内コース
 - August 2019: がん等の診療に携わる医師等に対する緩和ケア研修会 修了 @市立東大阪医療センター
 - March 2019: 大阪大学MD研究者育成プログラム 修了 @Kitazawa Lab https://kitazawa-lab.jp/member/old.html
+
+### Activities
+- Bouldering, climbing: 初段, V7 阪大山岳部, 中之島山岳部 https://nakanoshima-sangaku.github.io/
+- Martial arts (Taido): 初段, black belt 東大躰道部 http://ut-taido.com/
+- Programming: ou-med python party 阪医python会(情報医科学研究会) https://oumpy.github.io/
+- Startup: FoundX Fellows Program (2020) @Startup Inception Program of The University of Tokyo https://foundx.jp
