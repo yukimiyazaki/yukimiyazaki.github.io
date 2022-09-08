@@ -37,6 +37,7 @@ https://scholar.google.co.jp/citations?user=Zz1AoQ0AAAAJ
 **Yuki Miyazaki**, Takahiro Tabuchi
 "“Time-based” workplace smoking bans during working hours (including and excluding lunchtime) and combustible cigarette and heated tobacco product use: a cross-sectional analysis of the 2020 JASTIS study". Preventive Medicine Reports 29 (2022) 101938. https://doi.org/10.1016/j.pmedr.2022.101938
 
+- (Public health) 
 **Yuki Miyazaki**, Takahiro Tabuchi
 "Educational gradients in the use of electronic cigarettes including heat-not-burn tobacco products in Japan". Plos One 2018;13:e0191008.  doi:10.1371/journal.pone.0191008
  
