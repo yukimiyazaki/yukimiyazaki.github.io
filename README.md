@@ -41,6 +41,8 @@ https://scholar.google.co.jp/citations?user=Zz1AoQ0AAAAJ
 **Yuki Miyazaki**, Takahiro Tabuchi
 "Educational gradients in the use of electronic cigarettes including heat-not-burn tobacco products in Japan". Plos One 2018;13:e0191008.  https://doi.org/10.1371/journal.pone.0191008
  
+ [新聞掲載.pdf](https://github.com/yukimiyazaki/yukimiyazaki.github.io/files/9527827/default.pdf)
+ 
 ### Presentations
 
 - 2021: Totally Locked-in Syndromeを呈した高齢ボツリヌス症の一例, 木原 圭梧, 梶山 裕太, **宮崎 友希**, 厚井 知実, 江左 尚哉, 木村 康義, 岡崎 周平, 野邊 亮丞, 大野 喜代志, 嶋津 岳士, 望月 秀樹, 第118回 日本神経学会近畿地方会 2021年3月7日
@@ -75,5 +77,3 @@ https://scholar.google.co.jp/citations?user=Zz1AoQ0AAAAJ
 - Martial arts (Taido): 初段, black belt 東大躰道部 http://ut-taido.com/
 - Programming: ou-med python party 阪医python会(情報医科学研究会) https://oumpy.github.io/
 - Startup: FoundX Fellows Program (2020) @Startup Inception Program of The University of Tokyo https://foundx.jp
-
-[新聞掲載.pdf](https://github.com/yukimiyazaki/yukimiyazaki.github.io/files/9527827/default.pdf)
