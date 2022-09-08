@@ -1,7 +1,7 @@
 # Yuki Miyazaki, M.D.
 
 ## What's new
-- November 2021: Submitted new paper!
+- TV出演 July 2022: NHKWORLD『The New Future with Nanomaterials』 https://www3.nhk.or.jp/nhkworld/en/ondemand/video/2015285/
 - 学会発表 July 2021: 第128回 近畿精神神経学会 https://psy089.wixsite.com/website
 - MISC 2021: 三浦 耕人, 鐘本 英輝, 佐竹 祐人, **宮崎 友希**, 岩瀬 真生, 池田 学. バイオマーカー上アルツハイマー病が示唆された最遅発性統合失調症様精神病の一例 リスペリドンでの薬物加療が奏功したことに注目して. 老年精神医学雑誌. 2021. 32. 増刊I. 237-237
 - TV出演 Jan 2022: NHKBS1スペシャル『私たちのデジタル医療革命2022』 https://www.nhk.jp/p/bs1sp/ts/YMKV7LM62W/episode/te/JY3W6X786X/
@@ -33,8 +33,10 @@ https://scholar.google.co.jp/citations?user=Zz1AoQ0AAAAJ
 
 - (Public health) 
 **Yuki Miyazaki**, Takahiro Tabuchi
-"Educational gradients in the use of electronic cigarettes including heat-not-burn tobacco products in Japan". Plos One 2018;13:e0191008.doi:10.1371/journal.pone.0191008
-http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191008
+"“Time-based” workplace smoking bans during working hours (including and excluding lunchtime) and combustible cigarette and heated tobacco product use: a cross-sectional analysis of the 2020 JASTIS study". Preventive Medicine Reports 29 (2022) 101938. https://doi.org/10.1016/j.pmedr.2022.101938
+
+**Yuki Miyazaki**, Takahiro Tabuchi
+"Educational gradients in the use of electronic cigarettes including heat-not-burn tobacco products in Japan". Plos One 2018;13:e0191008.  doi:10.1371/journal.pone.0191008
  
 ### Presentations
 
