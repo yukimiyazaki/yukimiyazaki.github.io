@@ -1,5 +1,7 @@
 # Yuki Miyazaki, M.D.
 
+![image](https://user-images.githubusercontent.com/12081282/189150723-5a9e6913-6433-41db-8dd2-f75d98349aa4.png)
+
 ## What's new
 - TV出演 July 2022: NHKWORLD『The New Future with Nanomaterials』 https://www3.nhk.or.jp/nhkworld/en/ondemand/video/2015285/
 - 学会発表 July 2021: 第128回 近畿精神神経学会 https://psy089.wixsite.com/website
