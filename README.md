@@ -4,7 +4,6 @@
 
 ## What's new
 - TV出演 July 2022: NHKWORLD『The New Future with Nanomaterials』 https://www3.nhk.or.jp/nhkworld/en/ondemand/video/2015285/
-- 学会発表 July 2021: 第128回 近畿精神神経学会 https://psy089.wixsite.com/website
 - MISC 2021: 三浦 耕人, 鐘本 英輝, 佐竹 祐人, **宮崎 友希**, 岩瀬 真生, 池田 学. バイオマーカー上アルツハイマー病が示唆された最遅発性統合失調症様精神病の一例 リスペリドンでの薬物加療が奏功したことに注目して. 老年精神医学雑誌. 2021. 32. 増刊I. 237-237
 - TV出演 Jan 2022: NHKBS1スペシャル『私たちのデジタル医療革命2022』 https://www.nhk.jp/p/bs1sp/ts/YMKV7LM62W/episode/te/JY3W6X786X/
 - TV出演 Feb 2022: テレビ東京 ガイアの夜明け『認知症と向き合う』 https://www.tv-tokyo.co.jp/gaia/backnumber4/preview_20220211.html
@@ -44,6 +43,10 @@ https://scholar.google.co.jp/citations?user=Zz1AoQ0AAAAJ
  [新聞掲載.pdf](https://github.com/yukimiyazaki/yukimiyazaki.github.io/files/9527827/default.pdf)
  
 ### Presentations
+
+- 2022: 自傷を契機に精神科医療の関わりが開始された自閉症スペクトラム症例の経過, 竹村 友香, 三好 紀子, **宮崎 友希**, 岩瀬 真生, 池田 学, 第130回 近畿精神神経学会 2022年7月9日
+
+- 2021: 環境調整に難渋した若年性認知症の一例, **宮崎 友希**, 垰本 大喜, 鐘本 英輝, 吉山 顕次, 岩瀬 真生, 池田 学, 第128回 近畿精神神経学会 2021年7月31日 https://psy089.wixsite.com/website
 
 - 2021: Totally Locked-in Syndromeを呈した高齢ボツリヌス症の一例, 木原 圭梧, 梶山 裕太, **宮崎 友希**, 厚井 知実, 江左 尚哉, 木村 康義, 岡崎 周平, 野邊 亮丞, 大野 喜代志, 嶋津 岳士, 望月 秀樹, 第118回 日本神経学会近畿地方会 2021年3月7日
 
