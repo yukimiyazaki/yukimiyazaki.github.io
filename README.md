@@ -4,14 +4,15 @@
 
 ## What's new
 - TV出演 July 2022: NHKWORLD『The New Future with Nanomaterials』 https://www3.nhk.or.jp/nhkworld/en/ondemand/video/2015285/
-- MISC 2021: 三浦 耕人, 鐘本 英輝, 佐竹 祐人, **宮崎 友希**, 岩瀬 真生, 池田 学. バイオマーカー上アルツハイマー病が示唆された最遅発性統合失調症様精神病の一例 リスペリドンでの薬物加療が奏功したことに注目して. 老年精神医学雑誌. 2021. 32. 増刊I. 237-237
 - TV出演 Jan 2022: NHKBS1スペシャル『私たちのデジタル医療革命2022』 https://www.nhk.jp/p/bs1sp/ts/YMKV7LM62W/episode/te/JY3W6X786X/
 - TV出演 Feb 2022: テレビ東京 ガイアの夜明け『認知症と向き合う』 https://www.tv-tokyo.co.jp/gaia/backnumber4/preview_20220211.html
 - 学会発表 March 1st 2022:『認知症診療におけるシート型脳波計の応用』畑 真弘, **宮崎 友希**, 柳澤 琢史, 垰本 大喜, 佐竹 祐人, 佐藤 俊介, 鐘本 英輝, 吉山 顕次, 石井 良平, 池田 学, 第24回日本ヒト脳機能マッピング学会 シンポジウム７ ウェアラブル脳波計の可能性と問題点
-- 学会雑誌 June 2022: 『認知症診療における脳波検査の新たな役割への期待』畑 真弘, **宮崎 友希**, 池田 学, 精神医学, 第64巻 第6号, pp.885-891.
+- 雑誌 June 2022: 『認知症診療における脳波検査の新たな役割への期待』畑 真弘, **宮崎 友希**, 池田 学, 精神医学, 第64巻 第6号, pp.885-891.
+- 雑誌 Nov 2022: 『脳波とAIによる認知症の診断は可能か？』畑 真弘，**宮﨑 友希**，髙橋　隼, 池田 学, 精神科治療学 Vol.37 No.11 精神科臨床と脳科学の距離は縮まったか？—最新研究の現場から-
+- 『レビー小体病における認知の変動に関連する脳波変化について ～パッチ式脳波計を用いた計測による検討〜』**宮崎 友希**, 畑真弘, 垰夲大喜, 間宮由真, 髙橋隼, 吉山顕次, 池田学, 第52回日本臨床神経生理学会学術大会, 2022年11月.
 
 ### Work experience
-- April 2021 - Present: Senior resident
+- April 2021 - March 2022: Senior resident
 - April 2020 - March 2021: Junior resident @Osaka University Hospital
 - April 2019 - March 2020: Junior resident @Higashiosaka City Medical Center https://www.higashiosaka-mc.jp/
 
@@ -32,6 +33,9 @@ https://scholar.google.co.jp/citations?user=Zz1AoQ0AAAAJ
 
 - (Book) December 2019: 私にとっての“Choosing Wisely” 医学生・研修医・若手医師の“モヤモヤ”から
 
+- (Psychiatry)
+Hata, M., Watanabe, Y., Tanaka, T., Awata, K., **Miyazaki, Y**., Fukuma, R., ... & Yanagisawa, T. (Neuropsychobiology, in press). Precise Discrimination for Multiple Underlying Pathologies of Dementia Cases Based on Deep-Learning with Electroencephalography.
+
 - (Public health) 
 **Yuki Miyazaki**, Takahiro Tabuchi
 "“Time-based” workplace smoking bans during working hours (including and excluding lunchtime) and combustible cigarette and heated tobacco product use: a cross-sectional analysis of the 2020 JASTIS study". Preventive Medicine Reports 29 (2022) 101938. https://doi.org/10.1016/j.pmedr.2022.101938
@@ -45,6 +49,8 @@ https://scholar.google.co.jp/citations?user=Zz1AoQ0AAAAJ
 ### Presentations
 
 - 2022: 自傷を契機に精神科医療の関わりが開始された自閉症スペクトラム症例の経過, 竹村 友香, 三好 紀子, **宮崎 友希**, 岩瀬 真生, 池田 学, 第130回 近畿精神神経学会 2022年7月9日
+
+- 2021: 三浦 耕人, 鐘本 英輝, 佐竹 祐人, **宮崎 友希**, 岩瀬 真生, 池田 学. バイオマーカー上アルツハイマー病が示唆された最遅発性統合失調症様精神病の一例 リスペリドンでの薬物加療が奏功したことに注目して. 老年精神医学雑誌. 2021. 32. 増刊I. 237-237
 
 - 2021: 環境調整に難渋した若年性認知症の一例, **宮崎 友希**, 垰本 大喜, 鐘本 英輝, 吉山 顕次, 岩瀬 真生, 池田 学, 第128回 近畿精神神経学会 2021年7月31日 https://psy089.wixsite.com/website
 
