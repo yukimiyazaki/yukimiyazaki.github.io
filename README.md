@@ -12,7 +12,7 @@
 - 『レビー小体病における認知の変動に関連する脳波変化について ～パッチ式脳波計を用いた計測による検討〜』**宮崎 友希**, 畑真弘, 垰夲大喜, 間宮由真, 髙橋隼, 吉山顕次, 池田学, 第52回日本臨床神経生理学会学術大会, 2022年11月.
 
 ### Work experience
-- April 2021 - March 2022: Senior resident
+- April 2021 - Present: Senior resident
 - April 2020 - March 2021: Junior resident @Osaka University Hospital
 - April 2019 - March 2020: Junior resident @Higashiosaka City Medical Center https://www.higashiosaka-mc.jp/
 
