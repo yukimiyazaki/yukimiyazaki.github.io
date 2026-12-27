@@ -47,6 +47,8 @@ python3 _src/check.py
 
 研究テーマからリンクする3件に、それぞれ `"topic": "eeg"`、`"topic": "epidemiology"`、`"topic": "ai"` を1回ずつ指定します。このファイルは JSONL の取り込みでは上書きされません。
 
+リンクの見出しは任意の `"link": ["英語", "日本語"]` で指定できます。論文を入れ替える際は、見出しも更新するか、`link` を削除して既定の「Related paper / 関連論文」に戻します。
+
 ## 業績の表示ルール
 
 - 年別一覧は researchmap の掲載年月で整理します。巻号・ページと先行公開日は DOI ごとに補足できます。たとえば [International Psychogeriatrics の論文](https://pubmed.ncbi.nlm.nih.gov/40816947/) は2025年8月にオンライン公開され、[掲載号は2026年12月](https://api.crossref.org/works/10.1016/j.inpsyc.2025.100132)です。
