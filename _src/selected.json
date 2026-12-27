@@ -1,0 +1,31 @@
+[
+  {
+    "doi": "10.1016/j.inpsyc.2025.100132",
+    "topic": "eeg",
+    "link": ["Inferring amyloid pathology", "アミロイド病理の推定"],
+    "en": "We compared resting EEG with amyloid PET to study how brain rhythms relate to amyloid pathology in mild cognitive impairment.",
+    "ja": "軽度認知障害のある方の安静時脳波とアミロイドPETを比較し、脳波の位相振幅結合とアミロイド病理の関連を調べました。"
+  },
+  {
+    "doi": "10.1016/j.neunet.2023.12.009",
+    "topic": "ai",
+    "en": "We tested whether a deep learning model trained on resting EEG at one hospital could distinguish dementia subtypes at other hospitals.",
+    "ja": "ある病院の安静時脳波で学習した深層学習モデルが、他の病院でも認知症の病型を識別できるかを検討しました。"
+  },
+  {
+    "doi": "10.1002/epi4.70313",
+    "topic": "epidemiology",
+    "en": "We used nationwide data from Japan to examine the association between the number of ECT sessions and focal epilepsy.",
+    "ja": "日本の全国規模のデータを用いて、電気けいれん療法（ECT）の累積施行回数と焦点てんかんの関連を調べました。"
+  },
+  {
+    "doi": "10.1038/s41598-025-86449-2",
+    "en": "We examined whether portable EEG could help estimate amyloid-β and phosphorylated tau status in cerebrospinal fluid.",
+    "ja": "ポータブル脳波から髄液中のアミロイドβとリン酸化タウの状態を推定できるかを検討しました。"
+  },
+  {
+    "doi": "10.2196/63129",
+    "en": "We compared ChatGPT-4o’s performance on text-only and image-based questions from Japan’s medical licensing examination.",
+    "ja": "日本の医師国家試験で、文章のみの問題と画像を含む問題に対するChatGPT-4oの正答率を比較しました。"
+  }
+]

@@ -1,0 +1,1672 @@
+{
+  "updated": "2026-12-27",
+  "records": {
+    "research_experience": [
+      {
+        "id": "53206702",
+        "affiliation": {
+          "ja": "大阪大学",
+          "en": "The University of Osaka"
+        },
+        "section": {
+          "ja": "大学院医学系研究科",
+          "en": "Graduate School of Medicine"
+        },
+        "job": {
+          "ja": "招へい教員",
+          "en": "visiting academic staff"
+        },
+        "from_date": "2026-04",
+        "to_date": "9999"
+      },
+      {
+        "id": "52019720",
+        "affiliation": {
+          "ja": "小阪病院",
+          "en": "Kosaka Hospital"
+        },
+        "job": {
+          "ja": "医長",
+          "en": "Senior Psychiatrist"
+        },
+        "from_date": "2025-10",
+        "to_date": "9999"
+      },
+      {
+        "id": "47910447",
+        "affiliation": {
+          "ja": "大阪大学",
+          "en": "Osaka University"
+        },
+        "section": {
+          "ja": "医学部附属病院",
+          "en": "Hospital"
+        },
+        "job": {
+          "ja": "神経科・精神科 医員 (~2024/03;専門研修プログラム)"
+        },
+        "from_date": "2021-04",
+        "to_date": "2025-09"
+      },
+      {
+        "id": "47910594",
+        "affiliation": {
+          "ja": "大阪大学",
+          "en": "Osaka University"
+        },
+        "section": {
+          "ja": "医学部附属病院",
+          "en": "Hospital"
+        },
+        "job": {
+          "ja": "初期研修医"
+        },
+        "from_date": "2020-04",
+        "to_date": "2021-03"
+      },
+      {
+        "id": "47910740",
+        "affiliation": {
+          "ja": "市立東大阪医療センター"
+        },
+        "job": {
+          "ja": "初期研修医"
+        },
+        "from_date": "2019-04",
+        "to_date": "2020-03"
+      },
+      {
+        "id": "55683479",
+        "affiliation": {
+          "ja": "The University of Melbourne",
+          "en": "The University of Melbourne"
+        },
+        "section": {
+          "ja": "Department of Biomedical Engineering",
+          "en": "Department of Biomedical Engineering"
+        },
+        "job": {
+          "ja": "David Grayden's Laboratory",
+          "en": "David Grayden's Laboratory"
+        },
+        "job_title": {
+          "ja": "Visiting Researcher",
+          "en": "Visiting Researcher"
+        },
+        "from_date": "2018-01",
+        "to_date": "2018-03"
+      },
+      {
+        "id": "55684925",
+        "affiliation": {
+          "ja": "大阪大学",
+          "en": "The University of Osaka"
+        },
+        "section": {
+          "ja": "大学院医学系研究科",
+          "en": "Graduate School of Medicine"
+        },
+        "job": {
+          "ja": "技術補佐員",
+          "en": "Technical Assistant"
+        },
+        "from_date": "2017-04",
+        "to_date": "2018-03"
+      },
+      {
+        "id": "52319326",
+        "affiliation": {
+          "ja": "精神科専門医"
+        }
+      },
+      {
+        "id": "52319313",
+        "affiliation": {
+          "ja": "精神保健指定医"
+        }
+      }
+    ],
+    "education": [
+      {
+        "id": "45941313",
+        "affiliation": {
+          "ja": "大阪大学",
+          "en": "Osaka University"
+        },
+        "department": {
+          "ja": "大学院医学系研究科",
+          "en": "Graduate School of Medicine"
+        },
+        "from_date": "2022-04",
+        "to_date": "2026-03"
+      },
+      {
+        "id": "45811802",
+        "affiliation": {
+          "ja": "大阪大学",
+          "en": "Osaka University"
+        },
+        "department": {
+          "ja": "医学部",
+          "en": "Faculty of Medicine"
+        },
+        "course": {
+          "ja": "医学科",
+          "en": "Medical School"
+        },
+        "from_date": "2014-09",
+        "to_date": "2019-03"
+      },
+      {
+        "id": "47909852",
+        "affiliation": {
+          "ja": "東京大学",
+          "en": "The University of Tokyo"
+        },
+        "department": {
+          "ja": "大学院工学系研究科",
+          "en": "The Graduate School of Engineering"
+        },
+        "course": {
+          "ja": "物理工学専攻",
+          "en": "Department of Applied Physics"
+        },
+        "from_date": "2013-04",
+        "to_date": "2014-08"
+      },
+      {
+        "id": "47909749",
+        "affiliation": {
+          "ja": "東京大学",
+          "en": "The University of Tokyo"
+        },
+        "department": {
+          "ja": "工学部",
+          "en": "The Faculty of Engineering"
+        },
+        "course": {
+          "ja": "物理工学科",
+          "en": "Department of Applied Physics"
+        },
+        "from_date": "2009-04",
+        "to_date": "2013-03"
+      }
+    ],
+    "published_papers": [
+      {
+        "id": "54750687",
+        "paper_title": {
+          "en": "Patients Receiving 100 or More Electroconvulsive Therapy Treatments in a Nationwide Cohort"
+        },
+        "authors": [
+          "Masahiro Hata",
+          "Yuki Miyazaki",
+          "Shun Takahashi"
+        ],
+        "publication_name": {
+          "en": "Acta Psychiatrica Scandinavica"
+        },
+        "referee": true,
+        "publication_date": "2026-12",
+        "doi": "10.1111/acps.70137"
+      },
+      {
+        "id": "52187380",
+        "paper_title": {
+          "en": "Comparison of EEG features between patients with and without reduced 123I-MIBG myocardial scintigraphy uptake: A 6-year retrospective study of 230 patients with suspected dementia"
+        },
+        "authors": [
+          "Hisaki Omori",
+          "Masahiro Hata",
+          "Kazue Shigenobu",
+          "Shun Takahashi",
+          "Yuki Miyazaki",
+          "Mitsuhiro Eto",
+          "Yuta Nakagawa",
+          "Atsuya Hirashima",
+          "Kanae Muto",
+          "Kazuhiro Shinosaki",
+          "Manabu Ikeda"
+        ],
+        "publication_name": {
+          "en": "International Psychogeriatrics"
+        },
+        "referee": true,
+        "publication_date": "2026-12",
+        "doi": "10.1016/j.inpsyc.2026.100197"
+      },
+      {
+        "id": "50890161",
+        "paper_title": {
+          "en": "Inferring amyloid pathologies among patients with mild cognitive impairment using phase‒amplitude coupling of electroencephalography: A case‒control study"
+        },
+        "authors": [
+          "Yuki Miyazaki",
+          "Masahiro Hata",
+          "Shun Takahashi",
+          "Ryohei Fukuma",
+          "Daiki Taomoto",
+          "Yuto Satake",
+          "Takashi Suehiro",
+          "Hideki Kanemoto",
+          "Kenji Yoshiyama",
+          "Keiko Matsunaga",
+          "Kayako Isohashi",
+          "Haruhiko Kishima",
+          "Manabu Ikeda",
+          "Takufumi Yanagisawa"
+        ],
+        "publication_name": {
+          "en": "International Psychogeriatrics"
+        },
+        "published_paper_owner_roles": [
+          "lead"
+        ],
+        "referee": true,
+        "publication_date": "2026-12",
+        "doi": "10.1016/j.inpsyc.2025.100132"
+      },
+      {
+        "id": "55594197",
+        "paper_title": {
+          "en": "Real-world treatment pathways involving electroconvulsive therapy and clozapine in schizophrenia spectrum disorders"
+        },
+        "authors": [
+          "Masahiro Hata",
+          "Yuki Miyazaki",
+          "Shun Takahashi"
+        ],
+        "publication_name": {
+          "en": "BJPsych Open"
+        },
+        "volume": "12",
+        "number": "6",
+        "referee": true,
+        "publication_date": "2026-11-30",
+        "doi": "10.1192/bjo.2026.12151"
+      },
+      {
+        "id": "53888851",
+        "paper_title": {
+          "en": "Temporal pattern of dementia with lewy bodies diagnostic labels around electroconvulsive therapy: A nationwide claims-based study"
+        },
+        "authors": [
+          "Masahiro Hata",
+          "Yuki Miyazaki",
+          "Shun Takahashi",
+          "Manabu Ikeda"
+        ],
+        "publication_name": {
+          "en": "International Psychogeriatrics"
+        },
+        "volume": "38",
+        "number": "5",
+        "starting_page": "100224",
+        "ending_page": "100224",
+        "referee": true,
+        "publication_date": "2026-09",
+        "doi": "10.1016/j.inpsyc.2026.100224"
+      },
+      {
+        "id": "54544034",
+        "paper_title": {
+          "en": "Cumulative electroconvulsive therapy sessions and focal epilepsy: A nationwide cohort study in Japan"
+        },
+        "authors": [
+          "Masahiro Hata",
+          "Yuki Miyazaki",
+          "Hisaki Omori",
+          "Shun Takahashi",
+          "Manabu Ikeda"
+        ],
+        "publication_name": {
+          "en": "Epilepsia Open"
+        },
+        "referee": true,
+        "publication_date": "2026-07-29",
+        "doi": "10.1002/epi4.70313"
+      },
+      {
+        "id": "53206636",
+        "paper_title": {
+          "en": "Preoperative frontal EEG power spectral features associated with psychomotor subtypes of postoperative delirium in cardiovascular surgery: a prospective study"
+        },
+        "authors": [
+          "Chie Nagata",
+          "Masahiro Hata",
+          "Yuki Miyazaki",
+          "Riko Miyoshi",
+          "Mayu Futamura",
+          "Tamiki Wada",
+          "Kiyoshi Yoshida",
+          "Shigeru Miyagawa",
+          "Manabu Ikeda",
+          "Takayoshi Ueno"
+        ],
+        "publication_name": {
+          "en": "Scientific Reports"
+        },
+        "referee": true,
+        "publication_date": "2026-03-26",
+        "doi": "10.1038/s41598-026-46109-5"
+      },
+      {
+        "id": "52019730",
+        "paper_title": {
+          "en": "EEG monitoring at home for sleep: A feasibility and usability study"
+        },
+        "authors": [
+          "Gill Livingston",
+          "Penny Rapapor",
+          "Tsuyoshi Sekitani",
+          "Monica Manela",
+          "Andrew Sommerlad",
+          "Toshikazu Nezu",
+          "Ruan-Ching Yu",
+          "Clare Yu",
+          "Yuto Satake",
+          "Teppei Araki",
+          "Yuki Miyazaki",
+          "Masahiro Hata",
+          "Manabu Ikeda"
+        ],
+        "publication_name": {
+          "en": "The American Journal of Geriatric Psychiatry"
+        },
+        "referee": true,
+        "publication_date": "2025-12",
+        "doi": "10.1016/j.jagp.2025.11.018"
+      },
+      {
+        "id": "48394301",
+        "paper_title": {
+          "en": "Accurate deep-learning model to differentiate dementia severity and diagnosis using a portable electroencephalography device"
+        },
+        "authors": [
+          "Masahiro Hata",
+          "Takufumi Yanagisawa",
+          "Yuki Miyazaki",
+          "Hisaki Omori",
+          "Atsuya Hirashima",
+          "Yuta Nakagawa",
+          "Mitsuhiro Eto",
+          "Kenji Yoshiyama",
+          "Hideki Kanemoto",
+          "Byambadorj Nyamradnaa",
+          "Shusuke Yoshimoto",
+          "Kotaro Ezure",
+          "Shun Takahashi",
+          "Manabu Ikeda"
+        ],
+        "publication_name": {
+          "en": "Scientific Reports"
+        },
+        "volume": "15",
+        "number": "1",
+        "referee": true,
+        "publication_date": "2025-07-20",
+        "doi": "10.1038/s41598-025-12526-1"
+      },
+      {
+        "id": "48957815",
+        "paper_title": {
+          "en": "Screening of Aβ and phosphorylated tau status in the cerebrospinal fluid through machine learning analysis of portable electroencephalography data"
+        },
+        "authors": [
+          "Masahiro Hata",
+          "Yuki Miyazaki",
+          "Kohji Mori",
+          "Kenji Yoshiyama",
+          "Shoshin Akamine",
+          "Hideki Kanemoto",
+          "Shiho Gotoh",
+          "Hisaki Omori",
+          "Atsuya Hirashima",
+          "Yuto Satake",
+          "Takashi Suehiro",
+          "Shun Takahashi",
+          "Manabu Ikeda"
+        ],
+        "publication_name": {
+          "en": "Scientific Reports"
+        },
+        "volume": "15",
+        "number": "1",
+        "published_paper_owner_roles": [
+          "lead"
+        ],
+        "referee": true,
+        "publication_date": "2025-01-15",
+        "doi": "10.1038/s41598-025-86449-2"
+      },
+      {
+        "id": "46781076",
+        "paper_title": {
+          "en": "Performance of ChatGPT-4o on the Japanese Medical Licensing Examination: Evalution of Accuracy in Text-Only and Image-Based Questions"
+        },
+        "authors": [
+          "Yuki Miyazaki",
+          "Masahiro Hata",
+          "Hisaki Omori",
+          "Atsuya Hirashima",
+          "Yuta Nakagawa",
+          "Mitsuhiro Eto",
+          "Shun Takahashi",
+          "Manabu Ikeda"
+        ],
+        "publication_name": {
+          "en": "JMIR Medical Education"
+        },
+        "volume": "10",
+        "number": "e63129",
+        "published_paper_owner_roles": [
+          "lead",
+          "corresponding"
+        ],
+        "referee": true,
+        "publication_date": "2024-12-24",
+        "doi": "10.2196/63129"
+      },
+      {
+        "id": "47112332",
+        "paper_title": {
+          "en": "A case with temporal spikes on electroencephalography induced by over 80 sessions of electroconvulsive therapy"
+        },
+        "authors": [
+          "Hisaki Omori",
+          "Masahiro Hata",
+          "Matasaburo Kobayashi",
+          "Yuki Miyazaki",
+          "Atsuya Hirashima",
+          "Shun Takahashi",
+          "Manabu Ikeda"
+        ],
+        "publication_name": {
+          "en": "Psychiatry and Clinical Neurosciences Reports"
+        },
+        "volume": "3",
+        "number": "3",
+        "referee": true,
+        "publication_date": "2024-07-16",
+        "doi": "10.1002/pcn5.227"
+      },
+      {
+        "id": "47240236",
+        "paper_title": {
+          "en": "Hidden cases of epilepsy in cognitive impairment clinics: Exploring the use of a portable device for simplified electroencephalography testing"
+        },
+        "authors": [
+          "Masahiro Hata",
+          "Yuto Satake",
+          "Yuki Miyazaki",
+          "Hisaki Omori",
+          "Atsuya Hirashima",
+          "Hideki Kanemoto",
+          "Kenji Yoshiyama",
+          "Shun Takahashi",
+          "Manabu Ikeda"
+        ],
+        "publication_name": {
+          "en": "Epilepsy & Behavior Reports"
+        },
+        "starting_page": "100701",
+        "ending_page": "100701",
+        "referee": true,
+        "publication_date": "2024-07",
+        "doi": "10.1016/j.ebr.2024.100701"
+      },
+      {
+        "id": "46600837",
+        "paper_title": {
+          "en": "Utilizing portable electroencephalography to screen for pathology of Alzheimer’s disease: a methodological advancement in diagnosis of neurodegenerative diseases"
+        },
+        "authors": [
+          "Masahiro Hata",
+          "Yuki Miyazaki",
+          "Kohji Mori",
+          "Kenji Yoshiyama",
+          "Shoshin Akamine",
+          "Hideki Kanemoto",
+          "Shiho Gotoh",
+          "Hisaki Omori",
+          "Atsuya Hirashima",
+          "Yuto Satake",
+          "Takashi Suehiro",
+          "Shun Takahashi",
+          "Manabu Ikeda"
+        ],
+        "publication_name": {
+          "en": "Frontiers in Psychiatry"
+        },
+        "volume": "15",
+        "published_paper_owner_roles": [
+          "lead"
+        ],
+        "referee": true,
+        "publication_date": "2024-05-24",
+        "doi": "10.3389/fpsyt.2024.1392158"
+      },
+      {
+        "id": "45941268",
+        "paper_title": {
+          "en": "A deep learning model for the detection of various dementia and MCI pathologies based on resting-state electroencephalography data: A retrospective multicentre study"
+        },
+        "authors": [
+          "Yusuke Watanabe",
+          "Yuki Miyazaki",
+          "Masahiro Hata",
+          "Ryohei Fukuma",
+          "Yasunori Aoki",
+          "Hiroaki Kazui",
+          "Toshihiko Araki",
+          "Daiki Taomoto",
+          "Yuto Satake",
+          "Takashi Suehiro",
+          "Shunsuke Sato",
+          "Hideki Kanemoto",
+          "Kenji Yoshiyama",
+          "Ryouhei Ishii",
+          "Tatsuya Harada",
+          "Haruhiko Kishima",
+          "Manabu Ikeda",
+          "Takufumi Yanagisawa"
+        ],
+        "publication_name": {
+          "en": "Neural Networks"
+        },
+        "volume": "171",
+        "starting_page": "242",
+        "ending_page": "250",
+        "published_paper_owner_roles": [
+          "lead"
+        ],
+        "referee": true,
+        "publication_date": "2024-03",
+        "doi": "10.1016/j.neunet.2023.12.009"
+      },
+      {
+        "id": "45941288",
+        "paper_title": {
+          "en": "Author Correction: Development of postoperative delirium prediction models in patients undergoing cardiovascular surgery using machine learning algorithms"
+        },
+        "authors": [
+          "Chie Nagata",
+          "Masahiro Hata",
+          "Yuki Miyazaki",
+          "Hirotada Masuda",
+          "Tamiki Wada",
+          "Tasuku Kimura",
+          "Makoto Fujii",
+          "Yasushi Sakurai",
+          "Yasuko Matsubara",
+          "Kiyoshi Yoshida",
+          "Shigeru Miyagawa",
+          "Manabu Ikeda",
+          "Takayoshi Ueno"
+        ],
+        "publication_name": {
+          "en": "Scientific Reports"
+        },
+        "volume": "14",
+        "number": "1",
+        "referee": true,
+        "publication_date": "2024-02-22",
+        "doi": "10.1038/s41598-024-51975-y"
+      },
+      {
+        "id": "45941275",
+        "paper_title": {
+          "en": "Predicting postoperative delirium after cardiovascular surgeries from preoperative portable electroencephalography oscillations"
+        },
+        "authors": [
+          "Masahiro Hata",
+          "Yuki Miyazaki",
+          "Chie Nagata",
+          "Hirotada Masuda",
+          "Tamiki Wada",
+          "Shun Takahashi",
+          "Ryouhei Ishii",
+          "Shigeru Miyagawa",
+          "Manabu Ikeda",
+          "Takayoshi Ueno"
+        ],
+        "publication_name": {
+          "en": "Frontiers in Psychiatry"
+        },
+        "volume": "14",
+        "published_paper_owner_roles": [
+          "lead"
+        ],
+        "referee": true,
+        "publication_date": "2023-11-14",
+        "doi": "10.3389/fpsyt.2023.1287607"
+      },
+      {
+        "id": "45941278",
+        "paper_title": {
+          "en": "Precise Discrimination for Multiple Etiologies of Dementia Cases Based on Deep Learning with Electroencephalography"
+        },
+        "authors": [
+          "Masahiro Hata",
+          "Yusuke Watanabe",
+          "Takumi Tanaka",
+          "Kimihisa Awata",
+          "Yuki Miyazaki",
+          "Ryohei Fukuma",
+          "Daiki Taomoto",
+          "Yuto Satake",
+          "Takashi Suehiro",
+          "Hideki Kanemoto",
+          "Kenji Yoshiyama",
+          "Masao Iwase",
+          "Shunichiro Ikeda",
+          "Keiichiro Nishida",
+          "Yoshiteru Takekita",
+          "Masafumi Yoshimura",
+          "Ryouhei Ishii",
+          "Hiroaki Kazui",
+          "Tatsuya Harada",
+          "Haruhiko Kishima",
+          "Manabu Ikeda",
+          "Takufumi Yanagisawa"
+        ],
+        "publication_name": {
+          "en": "Neuropsychobiology"
+        },
+        "volume": "82",
+        "number": "2",
+        "starting_page": "81",
+        "ending_page": "90",
+        "referee": true,
+        "publication_date": "2023-01-19",
+        "doi": "10.1159/000528439"
+      },
+      {
+        "id": "45941260",
+        "paper_title": {
+          "en": "“Time-based” workplace smoking bans during working hours (including and excluding lunchtime) and combustible cigarette and heated tobacco product use: a cross-sectional analysis of the 2020 JASTIS study"
+        },
+        "authors": [
+          "Yuki Miyazaki",
+          "Takahiro Tabuchi"
+        ],
+        "publication_name": {
+          "en": "Preventive Medicine Reports"
+        },
+        "volume": "29",
+        "starting_page": "101938",
+        "ending_page": "101938",
+        "published_paper_owner_roles": [
+          "lead"
+        ],
+        "referee": true,
+        "publication_date": "2022-10",
+        "doi": "10.1016/j.pmedr.2022.101938"
+      },
+      {
+        "id": "46213435",
+        "paper_title": {
+          "en": "A Deep Learning Model for Detection of Dementia Diseases and Identification of Underlying Pathologies of Mild Cognitive Impairment Based on Resting-State Electroencephalography: A Retrospective, Multicenter Study"
+        },
+        "authors": [
+          "Yusuke Watanabe",
+          "Yuki Miyazaki",
+          "Masahiro Hata",
+          "Ryohei Fukuma",
+          "Yasunori Aoki",
+          "Hiroaki Kazui",
+          "Toshihiko Araki",
+          "Daiki Taomoto",
+          "Yuto Satake",
+          "Takashi Suehiro",
+          "Shunsuke Sato",
+          "Hideki Kanemoto",
+          "Kenji Yoshiyama",
+          "Ryouhei Ishii",
+          "Tatsuya Harada",
+          "Haruhiko Kishima",
+          "Manabu Ikeda",
+          "Takufumi Yanagisawa"
+        ],
+        "publication_name": {
+          "en": "SSRN Electronic Journal"
+        },
+        "published_paper_owner_roles": [
+          "lead"
+        ],
+        "publication_date": "2022",
+        "doi": "10.2139/ssrn.4304749"
+      },
+      {
+        "id": "45941251",
+        "paper_title": {
+          "en": "Educational gradients in the use of electronic cigarettes and heat-not-burn tobacco products in Japan"
+        },
+        "authors": [
+          "Yuki Miyazaki",
+          "Takahiro Tabuchi"
+        ],
+        "publication_name": {
+          "en": "PLOS ONE"
+        },
+        "volume": "13",
+        "number": "1",
+        "starting_page": "e0191008",
+        "ending_page": "e0191008",
+        "published_paper_owner_roles": [
+          "lead"
+        ],
+        "referee": true,
+        "publication_date": "2018-01-12",
+        "doi": "10.1371/journal.pone.0191008"
+      }
+    ],
+    "misc": [
+      {
+        "id": "55750303",
+        "paper_title": {
+          "en": "Clinical EEG Phase‐amplitude Coupling and Portable Frontal EEG Spectral Features as Potential Markers for Amyloid‐β Pathology"
+        },
+        "authors": [
+          "Yuki Miyazaki",
+          "Masahiro Hata",
+          "Shun Takahashi",
+          "Kohji Mori",
+          "Ryohei Fukuma",
+          "Daiki Taomoto",
+          "Yuto Satake",
+          "Takashi Suehiro",
+          "Hideki Kanemoto",
+          "Kenji Yoshiyama",
+          "Keiko Matsunaga",
+          "Kayako Isohashi",
+          "Shoshin Akamine",
+          "Shiho Gotoh",
+          "Hisaki Omori",
+          "Atsuya Hirashima",
+          "Haruhiko Kishima",
+          "Takufumi Yanagisawa",
+          "Manabu Ikeda"
+        ],
+        "publication_name": {
+          "en": "Alzheimer's & Dementia"
+        },
+        "volume": "22",
+        "number": "S2",
+        "published_paper_owner_roles": [
+          "lead"
+        ],
+        "publication_date": "2026-12-14",
+        "doi": "10.1002/alz71966_001053"
+      },
+      {
+        "id": "55750288",
+        "paper_title": {
+          "en": "Mobile patch EEGs – practicalities, acceptability, barriers and facilitators to patch use in people with mild or moderate dementia"
+        },
+        "authors": [
+          "Gill Livingston",
+          "Penny Rapaport",
+          "Yuto Satake",
+          "Andrew Sommerlad",
+          "Tsuyoshi Sekitani",
+          "Ruan‐Ching Yu",
+          "Teppei Araki",
+          "Monica Manela",
+          "Clare Yu",
+          "Yuki Miyazaki",
+          "Masahiro Hata",
+          "Manabu Ikeda"
+        ],
+        "publication_name": {
+          "en": "Alzheimer's & Dementia"
+        },
+        "volume": "21",
+        "number": "S7",
+        "publication_date": "2025-12-23",
+        "doi": "10.1002/alz70861_108041"
+      },
+      {
+        "id": "50841203",
+        "paper_title": {
+          "ja": "メタヨードベンジルグアニジン(MIBG)心筋取り込み低下と脳波帯域別パワーの関連"
+        },
+        "authors": [
+          "大森久樹",
+          "畑真弘",
+          "繁信和恵",
+          "篠崎和弘",
+          "宮﨑友希",
+          "平島温也",
+          "江藤光弘",
+          "中川雄太",
+          "武藤奏絵",
+          "髙橋隼",
+          "池田学"
+        ],
+        "publication_name": {
+          "ja": "日本薬物脳波学会学術集会 27回"
+        },
+        "publication_date": "2025-07"
+      },
+      {
+        "id": "52795803",
+        "paper_title": {
+          "ja": "人工心肺を用いた心臓血管外科手術後のせん妄発症を早期に予測する機械学習モデルの構築と検証"
+        },
+        "authors": [
+          "長田 知恵",
+          "桝田 浩禎",
+          "三好 璃子",
+          "畑 真弘",
+          "宮崎 友希",
+          "池田 学",
+          "宮川 繁",
+          "上野 高義"
+        ],
+        "publication_name": {
+          "ja": "日本循環器学会学術集会抄録集"
+        },
+        "volume": "89回",
+        "starting_page": "CO5",
+        "ending_page": "3",
+        "publication_date": "2025-03"
+      },
+      {
+        "id": "49969514",
+        "paper_title": {
+          "ja": "術前フレイルの観点を考慮した術後せん妄を予測する機械学習モデルの構築"
+        },
+        "authors": [
+          "三好璃子",
+          "長田知恵",
+          "桝田浩禎",
+          "畑真弘",
+          "宮崎友希",
+          "池田学",
+          "宮川繁",
+          "上野高義"
+        ],
+        "publication_name": {
+          "ja": "第89回日本循環器学会学術集会"
+        },
+        "publication_date": "2025-03"
+      },
+      {
+        "id": "49967702",
+        "paper_title": {
+          "ja": "認知症外来のMIBG心筋シンチグラフィ取り込み低下群と非低下群の脳波特性"
+        },
+        "authors": [
+          "大森 久樹",
+          "畑 真弘",
+          "平島 温也",
+          "宮崎 友希",
+          "繁信 和恵",
+          "篠崎 和弘",
+          "中川 雄太",
+          "江藤 光弘",
+          "高橋 隼",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "臨床神経生理学"
+        },
+        "volume": "52",
+        "number": "5",
+        "starting_page": "618",
+        "publication_date": "2024-10"
+      },
+      {
+        "id": "49382370",
+        "paper_title": {
+          "ja": "支持的な関わりによる治療と多職種連携により精神状態の増悪なく在宅移行できた複雑な家庭状況にあった解離性健忘の一例"
+        },
+        "authors": [
+          "戸田 成美",
+          "佐藤 俊介",
+          "金井 講治",
+          "岩瀬 真生",
+          "宮崎 友希",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "仁明会精神医学研究"
+        },
+        "volume": "22",
+        "number": "1",
+        "starting_page": "71",
+        "ending_page": "76",
+        "publication_date": "2024-09"
+      },
+      {
+        "id": "50841222",
+        "paper_title": {
+          "ja": "クロザピン使用に関連する脳波変化とてんかん発作の関連について ～当科の過去14 年分の導入症例における後方視的研究考察～"
+        },
+        "authors": [
+          "平島温也, 畑真弘, 上野慶太, 大森久樹, 宮﨑友希, 中川雄太, 江藤光弘, 藤本美智子, 石井良平, 髙橋隼, 池田学"
+        ],
+        "publication_name": {
+          "ja": "第26回日本薬物脳波学会学術集会"
+        },
+        "publication_date": "2024-07"
+      },
+      {
+        "id": "49393240",
+        "paper_title": {
+          "ja": "-脳を調整する-新時代の治療技法-シート型脳波計の認知症診療への応用"
+        },
+        "authors": [
+          "畑真弘",
+          "宮崎友希",
+          "池田学"
+        ],
+        "publication_name": {
+          "ja": "精神科治療学"
+        },
+        "volume": "39",
+        "number": "6",
+        "publication_date": "2024-06"
+      },
+      {
+        "id": "49393254",
+        "paper_title": {
+          "ja": "レビー小体型認知症の認知の変動に関連する脳波律動の変化~2症例による検討~"
+        },
+        "authors": [
+          "宮崎友希",
+          "畑真弘",
+          "大森久樹",
+          "平島温也",
+          "垰本大喜",
+          "竹田佳世",
+          "吉山顕次",
+          "高橋隼",
+          "池田学"
+        ],
+        "publication_name": {
+          "ja": "Dementia Japan"
+        },
+        "volume": "37",
+        "number": "4",
+        "publication_date": "2023-10"
+      },
+      {
+        "id": "48830715",
+        "paper_title": {
+          "ja": "認知症研究の最前線 安静時脳波による認知症の自動診断"
+        },
+        "authors": [
+          "柳澤 琢史",
+          "畑 真弘",
+          "渡邊 裕亮",
+          "福間 良平",
+          "青木 保典",
+          "數井 裕光",
+          "宮崎 友希",
+          "石井 良平",
+          "吉山 顕次",
+          "貴島 晴彦",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "臨床神経生理学"
+        },
+        "volume": "51",
+        "number": "5",
+        "starting_page": "438",
+        "ending_page": "438",
+        "publication_date": "2023-10"
+      },
+      {
+        "id": "46532495",
+        "paper_title": {
+          "ja": "クロザピン使用に関連する脳波変化について 当科の連続例からの考察"
+        },
+        "authors": [
+          "平島 温也",
+          "池田 学",
+          "畑 真弘",
+          "藤本 美智子",
+          "高橋 隼",
+          "宮崎 友希",
+          "大森 久樹"
+        ],
+        "publication_name": {
+          "ja": "臨床神経生理学"
+        },
+        "volume": "51",
+        "number": "5",
+        "starting_page": "591",
+        "ending_page": "591",
+        "publication_date": "2023-10"
+      },
+      {
+        "id": "46203269",
+        "paper_title": {
+          "ja": "クロザピン使用に関連する脳波変化について"
+        },
+        "authors": [
+          "平島 温也",
+          "畑 真弘",
+          "大森 久樹",
+          "宮崎 友希",
+          "高橋 隼",
+          "藤本 美智子",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "日本薬物脳波学会学術集会"
+        },
+        "volume": "25回",
+        "starting_page": "np14",
+        "ending_page": "np14",
+        "publication_date": "2023-08"
+      },
+      {
+        "id": "49001490",
+        "paper_title": {
+          "ja": "【ウェアラブル機器による生体活動の測定】シート型脳波計の認知症診療への応用について"
+        },
+        "authors": [
+          "畑 真弘",
+          "宮崎 友希",
+          "高橋 隼",
+          "城間 千奈",
+          "上野 慶太",
+          "石井 良平",
+          "柳澤 琢史",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "臨床神経生理学"
+        },
+        "volume": "51",
+        "number": "3",
+        "starting_page": "107",
+        "ending_page": "111",
+        "publication_date": "2023-06"
+      },
+      {
+        "id": "49476117",
+        "paper_title": {
+          "ja": "機械学習を用いた心臓血管外科術後せん妄の予測モデルの構築"
+        },
+        "authors": [
+          "長田知恵",
+          "桝田浩禎",
+          "畑真弘",
+          "宮崎友希",
+          "上野高義"
+        ],
+        "publication_name": {
+          "ja": "第87回日本循環器学会学術集会"
+        },
+        "publication_date": "2023-03"
+      },
+      {
+        "id": "49382349",
+        "paper_title": {
+          "ja": "自傷を契機に精神科医療のかかわりが開始された自閉スペクトラム症症例の経過"
+        },
+        "authors": [
+          "竹村友香",
+          "三好紀子",
+          "宮崎友希",
+          "岩瀬真生",
+          "池田学"
+        ],
+        "publication_name": {
+          "ja": "精神神経学雑誌"
+        },
+        "volume": "125",
+        "number": "1",
+        "starting_page": "83",
+        "publication_date": "2023-01"
+      },
+      {
+        "id": "47140347",
+        "paper_title": {
+          "ja": "80回を超える修正型電気けいれん療法を施行後に側頭部の陽性棘波を生じたが電気けいれん療法を継続できた1例"
+        },
+        "authors": [
+          "大森久樹",
+          "畑真弘",
+          "平島温也",
+          "宮崎友希",
+          "小林又三郎",
+          "高橋隼",
+          "池田学"
+        ],
+        "publication_name": {
+          "ja": "臨床神経生理学(Web)"
+        },
+        "volume": "51",
+        "number": "5",
+        "publication_date": "2023"
+      },
+      {
+        "id": "50840959",
+        "paper_title": {
+          "ja": "-精神科臨床と脳科学の距離は縮まったか？-脳波とAIによる認知症の診断は可能か？"
+        },
+        "authors": [
+          "畑 真弘",
+          "宮崎 友希",
+          "髙橋隼",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "精神科治療学"
+        },
+        "volume": "37",
+        "number": "11",
+        "publication_date": "2022-11"
+      },
+      {
+        "id": "48727913",
+        "paper_title": {
+          "ja": "高齢発症の妄想性障害患者に対する被害妄想の心理的背景を踏まえた非薬物的介入の一例"
+        },
+        "authors": [
+          "石丸 大貴",
+          "鐘本 英輝",
+          "宮崎 友希",
+          "佐竹 祐人",
+          "小泉 冬木",
+          "垰夲 大喜",
+          "堀田 牧",
+          "永田 優馬",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "老年精神医学雑誌"
+        },
+        "volume": "33",
+        "number": "増刊II",
+        "starting_page": "356",
+        "ending_page": "356",
+        "publication_date": "2022-11"
+      },
+      {
+        "id": "50070845",
+        "paper_title": {
+          "ja": "高齢発症の妄想性障害患者に対する被害妄想の心理的背景を踏まえた非薬物的介入の一例"
+        },
+        "authors": [
+          "石丸 大貴",
+          "鍵本 英輝",
+          "宮崎 友希",
+          "佐竹 祐人",
+          "小泉 冬木",
+          "垰夲 大喜",
+          "堀田 牧",
+          "永田 優馬",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "Dementia Japan"
+        },
+        "volume": "36",
+        "number": "4",
+        "starting_page": "802",
+        "ending_page": "802",
+        "publication_date": "2022-10"
+      },
+      {
+        "id": "46532494",
+        "paper_title": {
+          "ja": "レビー小体病における認知の変動に関連する脳波変化について パッチ式脳波計を用いて計測した1例による検討"
+        },
+        "authors": [
+          "宮崎 友希",
+          "畑 真弘",
+          "垰夲 大喜",
+          "間宮 由真",
+          "高橋 隼",
+          "吉山 顕次",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "臨床神経生理学"
+        },
+        "volume": "50",
+        "number": "5",
+        "starting_page": "468",
+        "ending_page": "468",
+        "publication_date": "2022-10"
+      },
+      {
+        "id": "46324917",
+        "paper_title": {
+          "ja": "ウエラブル機器による生体活動の測定 認知症診断におけるシート型脳波計の応用"
+        },
+        "authors": [
+          "畑 真弘",
+          "宮崎 友希",
+          "高橋 隼",
+          "吉山 顕次",
+          "柳澤 琢史",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "臨床神経生理学"
+        },
+        "volume": "50",
+        "number": "5",
+        "starting_page": "327",
+        "ending_page": "327",
+        "publication_date": "2022-10"
+      },
+      {
+        "id": "49393246",
+        "paper_title": {
+          "ja": "【認知症診療の新潮流-近未来の認知症診療に向けて】認知症診療における脳波検査の新たな役割への期待"
+        },
+        "authors": [
+          "畑 真弘",
+          "宮崎 友希",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "精神医学"
+        },
+        "volume": "64",
+        "number": "6",
+        "starting_page": "885",
+        "ending_page": "891",
+        "publication_date": "2022-06"
+      },
+      {
+        "id": "50841004",
+        "paper_title": {
+          "ja": "認知症診療におけるシート型脳波計の応用"
+        },
+        "authors": [
+          "畑 真弘",
+          "宮崎 友希",
+          "柳澤 琢史",
+          "垰本 大喜",
+          "佐竹 祐人",
+          "佐藤 俊介",
+          "鐘本 英輝",
+          "吉山 顕次",
+          "石井 良平",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "日本ヒト脳機能マッピング学会プログラム・抄録集"
+        },
+        "volume": "24th",
+        "starting_page": "85",
+        "publication_date": "2022-03"
+      },
+      {
+        "id": "48727915",
+        "paper_title": {
+          "ja": "環境調整に難渋した若年性認知症の1例"
+        },
+        "authors": [
+          "宮崎 友希",
+          "垰夲 大喜",
+          "鐘本 英輝",
+          "吉山 顕次",
+          "岩瀬 真生",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "精神神経学雑誌"
+        },
+        "volume": "124",
+        "number": "3",
+        "starting_page": "209",
+        "ending_page": "209",
+        "publication_date": "2022-03"
+      },
+      {
+        "id": "48727910",
+        "paper_title": {
+          "ja": "バイオマーカー上アルツハイマー病が示唆された最遅発性統合失調症様精神病の一例 リスペリドンでの薬物加療が奏功したことに注目して"
+        },
+        "authors": [
+          "三浦 耕人",
+          "鐘本 英輝",
+          "佐竹 祐人",
+          "宮崎 友希",
+          "岩瀬 真生",
+          "池田 学"
+        ],
+        "publication_name": {
+          "ja": "老年精神医学雑誌"
+        },
+        "volume": "32",
+        "number": "増刊I",
+        "starting_page": "237",
+        "ending_page": "237",
+        "publication_date": "2021-09"
+      },
+      {
+        "id": "49382407",
+        "paper_title": {
+          "ja": "Totally Locked-in Syndromeを呈した高齢ボツリヌス症の一例"
+        },
+        "authors": [
+          "木原圭梧",
+          "梶山裕太",
+          "宮崎友希",
+          "厚井知実",
+          "江左尚哉",
+          "木村康義",
+          "岡崎周平",
+          "野邊亮丞",
+          "大野喜代志",
+          "嶋津岳士",
+          "望月秀樹"
+        ],
+        "publication_name": {
+          "ja": "第118回 日本神経学会近畿地方会"
+        },
+        "publication_date": "2021-03"
+      },
+      {
+        "id": "49382419",
+        "paper_title": {
+          "ja": "NORSEを含む難治性てんかんを合併する脳炎の臨床的特徴と頻度"
+        },
+        "authors": [
+          "西川 徹",
+          "竹中 友洋",
+          "宮崎 友希",
+          "浅井 可奈子",
+          "白旗 恵美",
+          "木村 康義",
+          "宮下 典子",
+          "隅 寿恵",
+          "中 隆"
+        ],
+        "publication_name": {
+          "ja": "第61回日本神経学会学術大会"
+        },
+        "publication_date": "2020-05"
+      },
+      {
+        "id": "49382424",
+        "paper_title": {
+          "ja": "早期免疫療法と深麻酔により良好な経過を得たNew onset refractory status epilepticus (NORSE) の一例"
+        },
+        "authors": [
+          "竹中 友洋",
+          "西川 徹",
+          "宮崎 友希",
+          "浅井 可奈子",
+          "白旗 恵美",
+          "木村 康義",
+          "宮下 典子",
+          "隅 寿恵",
+          "中 隆"
+        ],
+        "publication_name": {
+          "ja": "第115回 日本神経学会近畿地方会"
+        },
+        "publication_date": "2019-12"
+      }
+    ],
+    "presentations": [
+      {
+        "id": "55750246",
+        "presentation_title": {
+          "ja": "大阪大学－UCL合同シンポジウム「ヘルシーエイジングと認知症をめぐる包括的研究・社会実装に向けて」",
+          "en": "UCL–UOsaka Joint Symposium “Healthy Ageing and Dementia: Advancing Global Knowledge for an Inclusive Society”"
+        },
+        "invited": true,
+        "promoter": {
+          "en": "The University of Osaka, University College London"
+        },
+        "location": {
+          "en": "Osaka"
+        },
+        "address_country": "JPN",
+        "publication_date": "2026-12",
+        "url": "https://iii.osaka-u.ac.jp/en/news/3348",
+        "pdf": "https://iii.osaka-u.ac.jp/cms_wp/wp-content/uploads/2026/10/UCL_UOsaka_joint_symposium_shortbio1013.pdf"
+      },
+      {
+        "id": "55750271",
+        "presentation_title": {
+          "en": "Clinical EEG Phase-Amplitude Coupling and Portable Frontal EEG Spectral Features as Potential Markers for Amyloid-β Pathology"
+        },
+        "event": {
+          "en": "Alzheimer’s Association International Conference (AAIC 2026)"
+        },
+        "invited": false,
+        "presentation_type": "poster_presentation",
+        "location": {
+          "en": "London"
+        },
+        "address_country": "GBR",
+        "publication_date": "2026-07"
+      },
+      {
+        "id": "52795771",
+        "presentation_title": {
+          "en": "Exploring neurophysiological correlates of cognitive fluctuations in patients with dementia with Lewy bodies through long-term frontal EEG monitoring"
+        },
+        "event": {
+          "en": "INTERNATIONAL PSYCHOGERIATRICS"
+        },
+        "publication_date": "2025-11",
+        "from_event_date": "2025-11",
+        "to_event_date": "2025-11"
+      },
+      {
+        "id": "50890233",
+        "presentation_title": {
+          "en": "Mobile patch EEGs – Acceptability, barriers and facilitators of patch use in people with mild to moderate dementia"
+        },
+        "event": {
+          "en": "Alzheimer’s Association International Conference (AAIC 2025)"
+        },
+        "invited": false,
+        "presentation_type": "poster_presentation",
+        "location": {
+          "en": "Toronto"
+        },
+        "address_country": "CAN",
+        "publication_date": "2025-07-30"
+      },
+      {
+        "id": "46003359",
+        "presentation_title": {
+          "ja": "AIによる脳波解析"
+        },
+        "event": {
+          "ja": "第46回Fmθ研究会"
+        },
+        "invited": true,
+        "presentation_type": "invited_oral_presentation",
+        "publication_date": "2024-03-30"
+      },
+      {
+        "id": "45941592",
+        "presentation_title": {
+          "ja": "職場におけるタバコ対策 -新型タバコ問題も含め-"
+        },
+        "event": {
+          "ja": "アルコール・薬物依存関連学会合同学術総会 産業医研修会１「タバコ問題・ニコチン依存症について議論する―最新の研究紹介も―」"
+        },
+        "invited": true,
+        "presentation_type": "nominated_symposium",
+        "publication_date": "2023-10-14",
+        "url": "https://kwcs.jp/alcohol2023/prog.html"
+      },
+      {
+        "id": "49475343",
+        "presentation_title": {
+          "ja": "高齢期において進行性難治性心不全を呈しPKD1フレームシフト変異が同定された多発性嚢胞腎の1例"
+        },
+        "event": {
+          "ja": "医学生研修医の日本内科学会ことはじめ2018京都"
+        },
+        "publication_date": "2018-04-14"
+      },
+      {
+        "id": "49475376",
+        "presentation_title": {
+          "en": "Educational gradients in the use of electronic cigarettes including heat-not-bun tobacco products in Japan"
+        },
+        "event": {
+          "en": "Society for Epidemiologic Research"
+        },
+        "publication_date": "2017-06-20"
+      }
+    ],
+    "teaching_experience": [
+      {
+        "id": "54503830",
+        "subject_name": {
+          "ja": "初期臨床研修（精神科）"
+        },
+        "institution_name": {
+          "ja": "小阪病院"
+        },
+        "description": {
+          "ja": "院内の臨床研修体制において、初期研修医の精神科診療指導を担当"
+        },
+        "from_date": "2026"
+      }
+    ],
+    "research_projects": [
+      {
+        "id": "52284109",
+        "research_project_title": {
+          "ja": "ウェアラブル脳波による地域在住認知症患者の睡眠段階とγ帯域活動の探究"
+        },
+        "offer_organization": {
+          "ja": "日本学術振興会"
+        },
+        "system_name": {
+          "ja": "科学研究費助成事業"
+        },
+        "category": {
+          "ja": "若手研究"
+        },
+        "research_project_owner_role": "principal_investigator",
+        "from_date": "2026-04",
+        "to_date": "2029-03",
+        "grant_number": "26K18932",
+        "amount": 4680000,
+        "kaken": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-26K18932",
+        "rm:misc": "https://researchmap.jp/yukimiyazaki/misc/55750303"
+      },
+      {
+        "id": "46909485",
+        "research_project_title": {
+          "ja": "次世代挑戦的研究者育成プロジェクト"
+        },
+        "offer_organization": {
+          "ja": "国立研究開発法人 科学技術振興機構"
+        },
+        "from_date": "2024-04",
+        "to_date": "2026-03",
+        "grant_number": "JPMJSP2138",
+        "rm:published_papers": "https://researchmap.jp/yukimiyazaki/published_papers/50890161"
+      },
+      {
+        "id": "45807848",
+        "research_project_title": {
+          "ja": "脳波データに深層学習アルゴリズムを適用した認知症患者の識別技術の検証と識別技術のパッチ式脳波計への応用"
+        },
+        "offer_organization": {
+          "ja": "公益社団法人 医学振興銀杏会"
+        },
+        "system_name": {
+          "ja": "地域医療に関する研究助成"
+        },
+        "research_project_owner_role": "principal_investigator",
+        "from_date": "2023-02",
+        "to_date": "2024-02"
+      }
+    ],
+    "social_contribution": [
+      {
+        "id": "45941528",
+        "social_contribution_title": {
+          "ja": "一般財団法人箕面市障害者事業団健康相談医"
+        },
+        "from_event_date": "2022",
+        "to_event_date": "2024"
+      }
+    ],
+    "media_coverage": [
+      {
+        "id": "50966140",
+        "media_coverage_title": {
+          "en": "The University of Osaka and University College London Present Collaborative Research at AAIC25 in Toronto"
+        },
+        "publisher": {
+          "en": "The University of Osaka"
+        },
+        "media_coverage_type": "internet",
+        "publication_date": "2025-08",
+        "url": "https://gi.osaka-u.ac.jp/ja/news/detail/117"
+      },
+      {
+        "id": "46600920",
+        "media_coverage_title": {
+          "ja": "昼休み含めた禁煙が有効 就業時間内のルール検証"
+        },
+        "event": {
+          "ja": "共同通信社、他"
+        },
+        "media_coverage_type": "paper",
+        "publication_date": "2022-09",
+        "url": "https://www.okinawatimes.co.jp/articles/-/1019355"
+      },
+      {
+        "id": "45941343",
+        "media_coverage_title": {
+          "en": "The New Future with Nanomaterials"
+        },
+        "publisher": {
+          "en": "NHK WORLD"
+        },
+        "media_coverage_type": "media_report",
+        "publication_date": "2022-07"
+      },
+      {
+        "id": "45941337",
+        "media_coverage_title": {
+          "ja": "私たちのデジタル医療革命2022"
+        },
+        "publisher": {
+          "ja": "NHK BS1"
+        },
+        "media_coverage_type": "media_report",
+        "publication_date": "2022-01"
+      },
+      {
+        "id": "46600909",
+        "media_coverage_title": {
+          "ja": "「加熱式」の喫煙 学歴と関係せず／阪大生ら調査"
+        },
+        "event": {
+          "ja": "共同通信社、他"
+        },
+        "media_coverage_type": "paper",
+        "publication_date": "2018-03",
+        "url": "https://www.okinawatimes.co.jp/articles/-/219314"
+      }
+    ],
+    "others": [
+      {
+        "id": "55750101",
+        "other_title": {
+          "ja": "実用英語技能検定1級 合格（CEFR C1）",
+          "en": "EIKEN Grade 1 (CEFR C1)"
+        },
+        "from_date": "2026-11"
+      }
+    ]
+  }
+}
