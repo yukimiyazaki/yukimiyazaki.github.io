@@ -281,7 +281,8 @@ def selections(rows):
         p = by_doi[doi]
         anchor = 'selected-' + p['id']
         if pick.get('topic'):
-            targets['paper-' + pick['topic']] = f'<a href="#{anchor}">{bi("Related paper", "関連論文")} <span aria-hidden="true">↓</span></a>'
+            label = bi(*pick.get('link', ['Related paper', '関連論文']))
+            targets['paper-' + pick['topic']] = f'<a href="#{anchor}">{label} <span aria-hidden="true">↓</span></a>'
         year = p['publication_date'][:4]
         online = ED['citation'].get(doi, {}).get('online')
         if online and online[:4] != year:
