@@ -12,16 +12,31 @@ function countPapers() {
 }
 
 function setLang(language) {
+  // Keep the same heading or record in view when translations change line counts.
+  let anchor;
+  let top;
+  if (root.lang !== language && window.scrollY > 0) {
+    const limit = document.querySelector('.mast').getBoundingClientRect().bottom + 24;
+    for (const item of document.querySelectorAll('main section, article, details, .entry, .line, .bio p, .group h3')) {
+      const box = item.getBoundingClientRect();
+      if (box.height && box.top <= limit && box.bottom > limit) {
+        anchor = item;
+        top = box.top;
+      }
+    }
+  }
   root.lang = language;
   for (const button of languageButtons) {
     button.setAttribute('aria-pressed', button.dataset.lang === language);
   }
   document.querySelector('nav').setAttribute('aria-label', language === 'ja' ? '主要メニュー' : 'Main');
   countPapers();
+  if (anchor) window.scrollBy(0, anchor.getBoundingClientRect().top - top);
   markSection();
 }
 
 function filterPapers(mode) {
+  archive.querySelector('.breakdown').hidden = mode === 'first';
   for (const button of filters) {
     button.setAttribute('aria-pressed', button.dataset.filter === mode);
   }

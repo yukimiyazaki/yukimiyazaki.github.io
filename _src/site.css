@@ -68,6 +68,7 @@ html[lang=ja] .other-name { letter-spacing: .04em; font-size: 1.25rem }
 .lead { font-size: 1.15rem; max-width: 57ch; line-height: 1.65; margin-top: 17px; text-wrap: pretty }
 .training { font-size: 1rem; color: var(--text-secondary); line-height: 1.65; margin-top: 6px; max-width: 66ch; text-wrap: pretty }
 html[lang=ja] .lead { font-size: 1.08rem; max-width: 30em; text-wrap: pretty }
+.lead .ja { word-break: keep-all; overflow-wrap: anywhere }
 .training .ja { word-break: keep-all; overflow-wrap: anywhere }
 .profiles, .local-nav, .links, .identifiers { gap: 4px 22px; margin-top: 18px; font-size: .93rem; font-weight: 550 }
 .profiles a, .links a, .identifiers a, .jump, .themes a { text-decoration: none; min-height: 30px; display: inline-flex; align-items: center; gap: .35em }
@@ -140,7 +141,7 @@ footer a { margin-left: auto }
   html[lang=ja] .themes h3 { font-size: 1.28rem; letter-spacing: 0 }
   .intro { padding-block: 38px }
   .identity { width: 67% }
-  .wave { width: 33% }
+  .wave { width: 30% }
   .lead { font-size: 1.1rem }
   .themes h3 { font-size: 1.35rem }
   .feature, .group, .line { grid-template-columns: 160px minmax(0,1fr) }
@@ -171,6 +172,7 @@ footer a { margin-left: auto }
   .degrees { font-size: .48em }
   .other-name { font-size: 1rem; line-height: 1.7 }
   .lead { margin-top: 15px; text-wrap: balance }
+  html[lang=ja] .lead { font-size: 1.04rem; text-wrap: balance }
   .training { margin-top: 10px }
   .profiles { gap: 2px 12px; font-size: .885rem; margin-top: 12px }
   .profiles a::after { display: none }
